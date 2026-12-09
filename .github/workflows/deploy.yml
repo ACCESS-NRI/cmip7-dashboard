@@ -3,23 +3,25 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
 concurrency:
   group: github-pages-deploy
   cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  # Build and upload the Pages artifact. Kept separate from deployment so that
+  # "Re-run failed jobs" after a transient deploy failure only re-runs `deploy`
+  # and doesn't upload a second "github-pages" artifact to the same run.
+  build:
     runs-on: ubuntu-latest
 
     permissions:
-      contents: write
-      pages: write
-      id-token: write
+      contents: read
+      pages: read # for actions/configure-pages
 
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      version: ${{ steps.version.outputs.version }}
 
     env:
       NITRO_PRESET: github_pages
@@ -30,12 +32,12 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: "26"
           cache: "npm"
@@ -71,21 +73,40 @@ jobs:
           APP_VERSION: ${{ steps.version.outputs.version }}
 
       - name: Setup Pages
-        uses: actions/configure-pages@v4
+        uses: actions/configure-pages@v6
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: "./.output/public"
 
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        if: github.ref == 'refs/heads/main'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+
+      - name: Checkout
+        uses: actions/checkout@v7
 
       - name: Create version tag
+        env:
+          VERSION: ${{ needs.build.outputs.version }}
         run: |
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git tag -a "${{ steps.version.outputs.version }}" -m "Release ${{ steps.version.outputs.version }}"
-          git push origin "${{ steps.version.outputs.version }}"
+          git tag -a "$VERSION" -m "Release $VERSION"
+          git push origin "$VERSION"
