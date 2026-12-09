@@ -633,6 +633,7 @@
     ]
   },
   {
+    "uuid": "ad492bb2-6162-48fa-a24f-d7faa083486b",
     "name": "piClim-control",
     "description": "-",
     "class": "sensitivity",
@@ -641,6 +642,7 @@
     "esgf_published_dataset_count": 0
   },
   {
+    "uuid": "448059c0-9f04-4ee3-a994-2d2dfec71ea4",
     "name": "piClim-anthro",
     "description": "-",
     "class": "sensitivity",
@@ -649,6 +651,7 @@
     "esgf_published_dataset_count": 0
   },
   {
+    "uuid": "a84898f2-3620-46a2-bfbe-399b3b2f8224",
     "name": "piClim-4xCO2",
     "description": "-",
     "class": "sensitivity",
@@ -702,7 +705,7 @@
     "esgf_published_dataset_count": 259
   },
   {
-    "uuid": "9f4782ca-6eed-48ea-8a55-4ba63d07151d",
+    "uuid": "6a176977-bb91-4b67-8325-462799c127af",
     "name": "esm-flat10-zec",
     "description": "-",
     "class": "sensitivity",
