@@ -1004,7 +1004,8 @@
     "expected_years_run": 300,
     "esgf_published_dataset_count": 0,
     "class": "sensitivity",
-    "aft": true
+    "aft": true,
+    "uuid": "50b95450-b148-420e-9668-d5bd44916213"
   },
   {
     "name": "abrupt-0p5xCO2",
@@ -1012,7 +1013,8 @@
     "expected_years_run": 300,
     "esgf_published_dataset_count": 0,
     "class": "sensitivity",
-    "aft": true
+    "aft": true,
+    "uuid": "eb171ebf-594f-4428-8c46-737acafd14c4"
   },
   {
     "name": "abrupt-127k",
