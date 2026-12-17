@@ -15,7 +15,7 @@
     "class": "baseline",
     "deck": true,
     "expected_years_run": 1028,
-    "esgf_published_dataset_count": 252
+    "esgf_published_dataset_count": 246
   },
   {
     "uuid": "cfcbc3a9-6f5a-4fa5-b963-24bd050e546b",
@@ -24,7 +24,7 @@
     "class": "baseline",
     "deck": true,
     "expected_years_run": 1116,
-    "esgf_published_dataset_count": 254
+    "esgf_published_dataset_count": 248
   },
   {
     "uuid": "bc4ae139-0c1d-4c05-aa75-7be4eb2e660f",
@@ -33,7 +33,7 @@
     "class": "sensitivity",
     "deck": true,
     "expected_years_run": 326,
-    "esgf_published_dataset_count": 239
+    "esgf_published_dataset_count": 230
   },
   {
     "name": "amip",
@@ -92,7 +92,7 @@
     "class": "historical",
     "deck": true,
     "expected_years_run": 172,
-    "esgf_published_dataset_count": 1350,
+    "esgf_published_dataset_count": 2620,
     "expected_n_ensembles": 10,
     "ensembles": [
       {
@@ -143,7 +143,7 @@
     "class": "historical",
     "deck": true,
     "expected_years_run": 172,
-    "esgf_published_dataset_count": 4050,
+    "esgf_published_dataset_count": 7825,
     "expected_n_ensembles": 30,
     "ensembles": [
       {
@@ -325,7 +325,7 @@
     "class": "projection",
     "aft": true,
     "expected_years_run": 129,
-    "esgf_published_dataset_count": 1350,
+    "esgf_published_dataset_count": 0,
     "expected_n_ensembles": 10,
     "ensembles": [
      {
@@ -507,7 +507,7 @@
     "class": "projection",
     "aft": true,
     "expected_years_run": 129,
-    "esgf_published_dataset_count": 4050,
+    "esgf_published_dataset_count": 0,
     "expected_n_ensembles": 30,
     "ensembles": [
       {
@@ -639,7 +639,7 @@
     "class": "sensitivity",
     "deck": true,
     "expected_years_run": 30,
-    "esgf_published_dataset_count": 0
+    "esgf_published_dataset_count": 98
   },
   {
     "uuid": "448059c0-9f04-4ee3-a994-2d2dfec71ea4",
@@ -648,7 +648,7 @@
     "class": "sensitivity",
     "deck": true,
     "expected_years_run": 30,
-    "esgf_published_dataset_count": 0
+    "esgf_published_dataset_count": 98
   },
   {
     "uuid": "a84898f2-3620-46a2-bfbe-399b3b2f8224",
@@ -657,7 +657,7 @@
     "class": "sensitivity",
     "deck": true,
     "expected_years_run": 30,
-    "esgf_published_dataset_count": 0
+    "esgf_published_dataset_count": 98
   },
   {
     "uuid": "7be18101-ad62-45db-9be7-e3703753b103",
@@ -666,7 +666,7 @@
     "class": "sensitivity",
     "deck": true,
     "expected_years_run": 169,
-    "esgf_published_dataset_count": 239
+    "esgf_published_dataset_count": 230
   },
   {
     "uuid": "f4cc0eee-412a-4f83-8495-819f4dd8dc5d",
@@ -675,7 +675,7 @@
     "class": "sensitivity",
     "aft": true,
     "expected_years_run": 167,
-    "esgf_published_dataset_count": 261
+    "esgf_published_dataset_count": 252
   },
   {
     "uuid": "104718fd-8ebe-456a-8035-344d1c183d90",
@@ -684,7 +684,7 @@
     "class": "sensitivity",
     "aft": true,
     "expected_years_run": 168,
-    "esgf_published_dataset_count": 261
+    "esgf_published_dataset_count": 252
   },
   {
     "uuid": "4d052f54-ddc0-4cb6-9fbb-c89054462d72",
@@ -693,7 +693,7 @@
     "class": "sensitivity",
     "aft": true,
     "expected_years_run": 305,
-    "esgf_published_dataset_count": 259
+    "esgf_published_dataset_count": 250
   },
   {
     "uuid": "05321bca-4ea1-46a4-b90d-55fce33d340a",
@@ -702,7 +702,7 @@
     "class": "sensitivity",
     "aft": true,
     "expected_years_run": 306,
-    "esgf_published_dataset_count": 259
+    "esgf_published_dataset_count": 250
   },
   {
     "uuid": "6a176977-bb91-4b67-8325-462799c127af",
